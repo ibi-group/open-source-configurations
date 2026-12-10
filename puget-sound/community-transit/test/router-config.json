@@ -202,6 +202,24 @@
       "frequency": "20s",
       "url": "https://api.pugetsound.onebusaway.org/api/gtfs_realtime/trip-updates-for-agency/95.pb?key=cc1bd3b1-15a9-446b-a095-0b56aac88819",
       "feedId": "WashingtonStateFerries"
+    },
+    {
+      "type": "real-time-alerts",
+      "frequency": "20s",
+      "url": "https://everett.mapstrat.com/current/gtfrealtime_ServiceAlerts.bin",
+      "feedId": "Everett"
+    },
+    {
+      "type": "stop-time-updater",
+      "frequency": "20s",
+      "url": "https://everett.mapstrat.com/current/gtfrealtime_TripUpdates.bin",
+      "feedId": "Everett"
+    },
+    {
+      "type": "vehicle-positions",
+      "frequency": "20s",
+      "url": "https://everett.mapstrat.com/current/gtfrealtime_VehiclePositions.bin",
+      "feedId": "Everett"
     }
   ]
 }
